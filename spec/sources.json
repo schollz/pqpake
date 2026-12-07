@@ -1,0 +1,34 @@
+{
+  "revision": "draft-vos-cfrg-pqpake-04",
+  "reference_commit": "1d8cc01e56dfe3d92a6d768aaa720a4615bb305f",
+  "files": {
+    "spec/draft-irtf-cfrg-kemeleon-02.txt": {
+      "url": "https://www.ietf.org/archive/id/draft-irtf-cfrg-kemeleon-02.txt",
+      "sha256": "d9ecba0530e1b83a44cdc2fd8afbd68e91a0ed59c0e28ea7c502e22bc170db16"
+    },
+    "spec/draft-irtf-cfrg-cpace-21.txt": {
+      "url": "https://www.ietf.org/archive/id/draft-irtf-cfrg-cpace-21.txt",
+      "sha256": "ed2772c26c21d43a199d490c1ebe5c5d2431a7dbce50d2124d4fa40957fbf58f"
+    },
+    "spec/draft-vos-cfrg-pqpake-04.txt": {
+      "url": "https://www.ietf.org/archive/id/draft-vos-cfrg-pqpake-04.txt",
+      "sha256": "5ae61d2e5b996f31d31260d00a8e969b350f1421f6d8e6a77c515bf38a36dbb1"
+    },
+    "testdata/ml-bua-skem.json": {
+      "url": "https://raw.githubusercontent.com/chris-wood/draft-pqpake/1d8cc01e56dfe3d92a6d768aaa720a4615bb305f/poc/vectors/ml-bua-skem.json",
+      "sha256": "62861829c7f2265d8cdf305da6476adee8268c65e75c63b203ca903cf9311a6a"
+    },
+    "testdata/oquake-mlbuaskem1024.json": {
+      "url": "https://raw.githubusercontent.com/chris-wood/draft-pqpake/1d8cc01e56dfe3d92a6d768aaa720a4615bb305f/poc/vectors/oquake-mlbuaskem1024.json",
+      "sha256": "d78de2b605da05134b03f6ce2c70d0e5f33586265100536d4af94f002a1a4c8d"
+    },
+    "testdata/cpaceoquake-x25519-mlbuaskem1024.json": {
+      "url": "https://raw.githubusercontent.com/chris-wood/draft-pqpake/1d8cc01e56dfe3d92a6d768aaa720a4615bb305f/poc/vectors/cpaceoquake-x25519-mlbuaskem1024.json",
+      "sha256": "c4879e2afed9b372c09fb176eaa2948b59893eeac51d6358afc91010fa85819a"
+    },
+    "testdata/cpace.json": {
+      "url": "https://raw.githubusercontent.com/cfrg/draft-irtf-cfrg-cpace/8fb4056e1b9201927d9f651b9970d9d5660c7892/testvectors.json",
+      "sha256": "e2a18e6f38d375c70902fb981005140388a0cad3247e1418eeacb2f6b2b94c37"
+    }
+  }
+}
