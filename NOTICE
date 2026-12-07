@@ -15,4 +15,6 @@ Michel Abdalla, Bjoern Haase, and Julia Hesse. See the archived specifications
 for their copyright and legal notices.
 
 Go dependencies retain their own licenses in their respective module source
-distributions. No dependency implementation is copied into this repository.
+distributions. No dependency implementation is copied into the Go source. The generated
+TypeScript browser bundle includes Noble code; its complete MIT notices
+are retained in typescript/NOTICE and copied beside the bundle at build time.

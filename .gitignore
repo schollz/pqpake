@@ -1,2 +1,8 @@
 *.test
 coverage.out
+
+typescript/node_modules/
+typescript/dist/
+typescript/test/.cache/
+typescript/test-results/
+typescript/playwright-report/

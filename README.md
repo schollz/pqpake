@@ -1,6 +1,6 @@
 # pqpake
 
-An experimental Go implementation of the **symmetric** password-authenticated
+Experimental Go and [native TypeScript](typescript/README.md) implementations of the **symmetric** password-authenticated
 key exchanges in [`draft-vos-cfrg-pqpake-04`](https://www.ietf.org/archive/id/draft-vos-cfrg-pqpake-04.txt),
 published November 17, 2026. It includes the P-384/ML-KEM-1024 hybrid intended
 for experiments with croc. It is a standalone package; it does not change croc.
@@ -9,6 +9,20 @@ for experiments with croc. It is a standalone package; it does not change croc.
 Matching test vectors establish functional compatibility, not a security proof,
 side-channel audit, or production readiness. The underlying draft is an
 individual Internet-Draft, not an IETF standard.
+
+## Native TypeScript and browsers
+
+The [TypeScript package](typescript/README.md) supports the same five suites
+without WebAssembly or a Go runtime. It has a self-contained browser ESM
+bundle, TypeScript declarations, shared draft vectors, Go interoperability
+tests in both roles, and Chromium/Firefox/WebKit page and Worker tests.
+It is experimental and does not carry a constant-time guarantee.
+
+```sh
+npm --prefix typescript ci
+npm --prefix typescript test
+npm --prefix typescript run test:browser
+```
 
 ## Configurations
 
