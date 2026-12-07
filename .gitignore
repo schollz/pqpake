@@ -6,3 +6,8 @@ typescript/dist/
 typescript/test/.cache/
 typescript/test-results/
 typescript/playwright-report/
+
+/node_modules/
+/test-results/
+/playwright-report/
+*.tgz

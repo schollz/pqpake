@@ -1,6 +1,11 @@
 import { build } from "esbuild";
+import { fileURLToPath } from "node:url";
+
+// Keep output paths stable whether invoked from the repository root or Git prepare.
+process.chdir(fileURLToPath(new URL("../", import.meta.url)));
 import { writeFile, copyFile } from "node:fs/promises";
 const result = await build({
+  absWorkingDir: fileURLToPath(new URL("../", import.meta.url)),
   entryPoints: ["src/index.ts"],
   outfile: "dist/browser.js",
   bundle: true,

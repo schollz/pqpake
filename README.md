@@ -19,10 +19,26 @@ tests in both roles, and Chromium/Firefox/WebKit page and Worker tests.
 It is experimental and does not carry a constant-time guarantee.
 
 ```sh
-npm --prefix typescript ci
-npm --prefix typescript test
-npm --prefix typescript run test:browser
+npm ci
+npm test
+npm run test:browser
 ```
+
+## Install
+
+Go applications can use `github.com/schollz/pqpake` at tag `v0.1.0`.
+The npm package is `@schollz/pqpake`, version `0.1.0`, published under the
+`experimental` dist-tag. Browser applications can also install the same source
+directly from GitHub:
+
+```sh
+npm install 'github:schollz/pqpake#v0.1.0'
+```
+
+Git installs run `prepare` to build the JavaScript and declarations. Registry
+packages include those artifacts, so consumers do not need a TypeScript toolchain.
+For repeatable application builds, pin a release or full commit hash. See the
+[TypeScript documentation](typescript/README.md) for the API and Worker usage.
 
 ## Configurations
 

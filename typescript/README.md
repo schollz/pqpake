@@ -1,7 +1,7 @@
 # Native TypeScript PQ-PAKE
 
 Native TypeScript implementation of the same five symmetric suites as the
-[Go package](../README.md), pinned to **draft-vos-cfrg-pqpake-04**. It runs in
+[Go package](https://github.com/schollz/pqpake#readme), pinned to **draft-vos-cfrg-pqpake-04**. It runs in
 browsers, ES module Workers, and Node without WebAssembly, Go runtime glue,
 Node built-ins, or Buffer polyfills. The runtime needs `Uint8Array`, `BigInt`,
 `TextEncoder`, and a secure `globalThis.crypto.getRandomValues` implementation.
@@ -9,12 +9,11 @@ Node built-ins, or Buffer polyfills. The runtime needs `Uint8Array`, `BigInt`,
 **Experimental, unaudited research software.** JavaScript/JIT execution and
 Noble's BigInt curve arithmetic are not guaranteed constant time. Passing
 vectors and browser tests does not establish production security. The draft
-is work in progress with the limitations described in its §11. This package
-does not yet integrate into croc's transfer protocol or change its defaults.
+is work in progress with the limitations described in its §11. Applications supply their own network protocol and final-key confirmation.
 
 ## Build and use
 
-From this directory, using Node 22.22.2 or newer:
+From the repository root, using Node 22.22.2 or newer:
 
 ```sh
 npm ci
@@ -22,13 +21,15 @@ npm run build
 npm run example
 ```
 
-`dist/index.js` and declarations are the ESM package entry point.
-`dist/browser.js` is a self-contained browser ESM bundle, with `LICENSE` and
+`typescript/dist/index.js` and declarations are the ESM package entry point.
+`typescript/dist/browser.js` is a self-contained browser ESM bundle, with `LICENSE` and
 `NOTICE` copied alongside it. A browser can import that bundle directly from
-an HTTP(S) server. A bundler can import the local package as
+an HTTP(S) server. A bundler can import the package as
 `@schollz/pqpake` or `@schollz/pqpake/browser`. Package exports deliberately
-exclude internal test hooks and deterministic random inputs. The npm package
-is private and has not been published.
+exclude internal test hooks and deterministic random inputs. The package is published as `@schollz/pqpake@0.1.0` under the `experimental`
+dist-tag. GitHub installs are also supported with
+`npm install 'github:schollz/pqpake#v0.1.0'`; the repository-root `prepare`
+script builds the same exports automatically.
 
 Run cryptographic operations in a dedicated module Worker, since the API is
 synchronous. An application can own handshake states in a handle map inside
