@@ -42,7 +42,7 @@ test("public ESM and browser entries expose only the supported nondeterministic 
 test("executable TypeScript example confirms final keys without printing secrets", () => {
   const run = spawnSync(
     process.execPath,
-    ["--experimental-strip-types", "examples/exchange.ts"],
+    ["--experimental-strip-types", "typescript/examples/exchange.ts"],
     { encoding: "utf8" },
   );
   assert.equal(run.status, 0, run.stderr);
